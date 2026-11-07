@@ -6,7 +6,6 @@ Flex layout that arranges children in one direction.
 
 - Category：Layout
 - Since：0.1.0
-- Docs：[stack](../../../docs/en/components/stack.md)
 
 ## Install
 
@@ -39,19 +38,19 @@ import { UStack } from '@uilo/kit-stack';
 
 ### Props
 
-| Prop         | Type             | Default     | Description           |
-| ------------ | ---------------- | ----------- | --------------------- |
-| `direction?` | `StackDirection` | `'column'`  | Direction.            |
-| `gap?`       | `StackGap`       | `'md'`      | Gap.                  |
-| `align?`     | `StackAlign`     | `'stretch'` | Cross-axis alignment. |
-| `justify?`   | `StackJustify`   | `'start'`   | Main-axis alignment.  |
-| `wrap?`      | `boolean`        | `false`     | Whether to wrap.      |
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `direction?` | `StackDirection` | `'column'` | Direction. |
+| `gap?` | `StackGap` | `'md'` | Gap. |
+| `align?` | `StackAlign` | `'stretch'` | Cross-axis alignment. |
+| `justify?` | `StackJustify` | `'start'` | Main-axis alignment. |
+| `wrap?` | `boolean` | `false` | Whether to wrap. |
 
 ### Slots
 
-| Slot      | Description |
-| --------- | ----------- |
-| `default` | Children.   |
+| Slot | Description |
+| --- | --- |
+| `default` | Children. |
 
 ## Examples
 
