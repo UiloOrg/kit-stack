@@ -38,18 +38,18 @@ import { UStack } from '@uilo/kit-stack';
 
 ### 属性
 
-| 属性 | 类型 | 默认值 | 说明 |
-| --- | --- | --- | --- |
-| `direction?` | `StackDirection` | `'column'` | 排列方向。 |
-| `gap?` | `StackGap` | `'md'` | 间距。 |
-| `align?` | `StackAlign` | `'stretch'` | 交叉轴对齐。 |
-| `justify?` | `StackJustify` | `'start'` | 主轴对齐。 |
-| `wrap?` | `boolean` | `false` | 是否换行。 |
+| 属性         | 类型             | 默认值      | 说明         |
+| ------------ | ---------------- | ----------- | ------------ |
+| `direction?` | `StackDirection` | `'column'`  | 排列方向。   |
+| `gap?`       | `StackGap`       | `'md'`      | 间距。       |
+| `align?`     | `StackAlign`     | `'stretch'` | 交叉轴对齐。 |
+| `justify?`   | `StackJustify`   | `'start'`   | 主轴对齐。   |
+| `wrap?`      | `boolean`        | `false`     | 是否换行。   |
 
 ### 插槽
 
-| 插槽 | 说明 |
-| --- | --- |
+| 插槽      | 说明     |
+| --------- | -------- |
 | `default` | 子元素。 |
 
 ## 示例

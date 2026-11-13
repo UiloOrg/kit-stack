@@ -38,19 +38,19 @@ import { UStack } from '@uilo/kit-stack';
 
 ### Props
 
-| Prop | Type | Default | Description |
-| --- | --- | --- | --- |
-| `direction?` | `StackDirection` | `'column'` | Direction. |
-| `gap?` | `StackGap` | `'md'` | Gap. |
-| `align?` | `StackAlign` | `'stretch'` | Cross-axis alignment. |
-| `justify?` | `StackJustify` | `'start'` | Main-axis alignment. |
-| `wrap?` | `boolean` | `false` | Whether to wrap. |
+| Prop         | Type             | Default     | Description           |
+| ------------ | ---------------- | ----------- | --------------------- |
+| `direction?` | `StackDirection` | `'column'`  | Direction.            |
+| `gap?`       | `StackGap`       | `'md'`      | Gap.                  |
+| `align?`     | `StackAlign`     | `'stretch'` | Cross-axis alignment. |
+| `justify?`   | `StackJustify`   | `'start'`   | Main-axis alignment.  |
+| `wrap?`      | `boolean`        | `false`     | Whether to wrap.      |
 
 ### Slots
 
-| Slot | Description |
-| --- | --- |
-| `default` | Children. |
+| Slot      | Description |
+| --------- | ----------- |
+| `default` | Children.   |
 
 ## Examples
 
