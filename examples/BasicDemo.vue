@@ -3,8 +3,26 @@ import { UStack } from '@uilo/kit-stack';
 </script>
 
 <template>
-  <UStack direction="row" gap="md">
-    <span>第一项</span>
-    <span>第二项</span>
-  </UStack>
+  <section class="demo-item">
+    <h3 class="demo-item__title">横向堆叠</h3>
+    <UStack direction="row" gap="md">
+      <span>第一项</span>
+      <span>第二项</span>
+    </UStack>
+  </section>
 </template>
+
+<style scoped>
+.demo-item {
+  display: grid;
+  justify-items: start;
+  gap: var(--uilo-space-2);
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
+</style>

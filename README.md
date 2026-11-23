@@ -55,3 +55,4 @@ import { UStack } from '@uilo/kit-stack';
 ## 示例
 
 - `BasicDemo.vue`：基础用法
+- `FeaturesDemo.vue`：FeaturesDemo

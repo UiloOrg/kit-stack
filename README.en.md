@@ -55,3 +55,4 @@ import { UStack } from '@uilo/kit-stack';
 ## Examples
 
 - `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Alignment and wrapping

@@ -7,5 +7,6 @@
   "props.justify": "Main-axis alignment.",
   "props.wrap": "Whether to wrap.",
   "slots.default": "Children.",
-  "examples.BasicDemo": "Basic usage"
+  "examples.BasicDemo": "Basic usage",
+  "examples.FeaturesDemo": "Horizontal stack"
 }
