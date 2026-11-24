@@ -1,22 +1,19 @@
 # UStack Stack
 
-> Auto-generated. Edit TSDoc in `src/*.types.ts` or `src/meta.ts`, then run `pnpm docs:gen`.
+[简体中文](https://github.com/UiloOrg/kit-stack/blob/main/README.md) | English
+
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
 Flex layout that arranges children in one direction.
 
 - Category：Layout
 - Since：0.1.0
+- Repository：[UiloOrg/kit-stack](https://github.com/UiloOrg/kit-stack)
 
 ## Install
 
 ```bash
 pnpm add @uilo/kit-stack
-```
-
-Import styles：
-
-```ts
-import '@uilo/kit-stack/style.css';
 ```
 
 ## Usage
@@ -27,12 +24,35 @@ import { UStack } from '@uilo/kit-stack';
 </script>
 
 <template>
-  <UStack direction="row" gap="md">
-    <span>First</span>
-    <span>Second</span>
-  </UStack>
+  <section class="demo-item">
+    <h3 class="demo-item__title">Horizontal stack</h3>
+    <UStack direction="row" gap="md">
+      <span>First</span>
+      <span>Second</span>
+    </UStack>
+  </section>
 </template>
+
+<style scoped>
+.demo-item {
+  display: grid;
+  justify-items: start;
+  gap: var(--uilo-space-2);
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
+</style>
 ```
+
+## Examples
+
+- `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Horizontal stack
 
 ## API
 
@@ -48,11 +68,40 @@ import { UStack } from '@uilo/kit-stack';
 
 ### Slots
 
-| Slot      | Description |
-| --------- | ----------- |
-| `default` | Children.   |
+| Slot      | Payload | Description |
+| --------- | ------- | ----------- |
+| `default` | —       | Children.   |
 
-## Examples
+### Type definitions
 
-- `BasicDemo.en-US.vue`: Basic usage
-- `FeaturesDemo.en-US.vue`: Alignment and wrapping
+#### `StackDirection`
+
+堆叠方向。
+
+```ts
+'row' | 'column';
+```
+
+#### `StackGap`
+
+间距。
+
+```ts
+'none' | 'sm' | 'md' | 'lg';
+```
+
+#### `StackAlign`
+
+交叉轴对齐。
+
+```ts
+'start' | 'center' | 'end' | 'stretch';
+```
+
+#### `StackJustify`
+
+主轴对齐。
+
+```ts
+'start' | 'center' | 'end' | 'between';
+```

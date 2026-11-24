@@ -1,22 +1,19 @@
 # UStack 堆叠布局
 
-> 自动生成，请修改 `src/*.types.ts` 的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+简体中文 | [English](https://github.com/UiloOrg/kit-stack/blob/main/README.en.md)
+
+> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
 
 按方向排列子元素的弹性布局。
 
 - 分类：布局
 - 起始版本：0.1.0
+- 仓库：[UiloOrg/kit-stack](https://github.com/UiloOrg/kit-stack)
 
 ## 安装
 
 ```bash
 pnpm add @uilo/kit-stack
-```
-
-按需引入样式：
-
-```ts
-import '@uilo/kit-stack/style.css';
 ```
 
 ## 使用
@@ -27,12 +24,35 @@ import { UStack } from '@uilo/kit-stack';
 </script>
 
 <template>
-  <UStack direction="row" gap="md">
-    <span>第一项</span>
-    <span>第二项</span>
-  </UStack>
+  <section class="demo-item">
+    <h3 class="demo-item__title">横向堆叠</h3>
+    <UStack direction="row" gap="md">
+      <span>第一项</span>
+      <span>第二项</span>
+    </UStack>
+  </section>
 </template>
+
+<style scoped>
+.demo-item {
+  display: grid;
+  justify-items: start;
+  gap: var(--uilo-space-2);
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
+</style>
 ```
+
+## 示例
+
+- `BasicDemo.vue`：基础用法
+- `FeaturesDemo.vue`：横向堆叠
 
 ## API
 
@@ -48,11 +68,40 @@ import { UStack } from '@uilo/kit-stack';
 
 ### 插槽
 
-| 插槽      | 说明     |
-| --------- | -------- |
-| `default` | 子元素。 |
+| 插槽      | 参数 | 说明     |
+| --------- | ---- | -------- |
+| `default` | —    | 子元素。 |
 
-## 示例
+### 类型定义
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：FeaturesDemo
+#### `StackDirection`
+
+堆叠方向。
+
+```ts
+'row' | 'column';
+```
+
+#### `StackGap`
+
+间距。
+
+```ts
+'none' | 'sm' | 'md' | 'lg';
+```
+
+#### `StackAlign`
+
+交叉轴对齐。
+
+```ts
+'start' | 'center' | 'end' | 'stretch';
+```
+
+#### `StackJustify`
+
+主轴对齐。
+
+```ts
+'start' | 'center' | 'end' | 'between';
+```
