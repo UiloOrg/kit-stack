@@ -1,22 +1,22 @@
-# UStack 堆叠布局
+# UStack Stack
 
-简体中文 | [English](https://github.com/UiloOrg/kit-stack/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-stack/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-按方向排列子元素的弹性布局。
+Flex layout that arranges children in one direction.
 
-- 分类：布局
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-stack](https://github.com/UiloOrg/kit-stack)
+- Category：Layout
+- Since：0.1.0
+- Repository：[UiloOrg/kit-stack](https://github.com/UiloOrg/kit-stack)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-stack
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
@@ -25,10 +25,10 @@ import { UStack } from '@uilo/kit-stack';
 
 <template>
   <section class="demo-item">
-    <h3 class="demo-item__title">横向堆叠</h3>
+    <h3 class="demo-item__title">Horizontal stack</h3>
     <UStack direction="row" gap="md">
-      <span>第一项</span>
-      <span>第二项</span>
+      <span>First</span>
+      <span>Second</span>
     </UStack>
   </section>
 </template>
@@ -49,30 +49,30 @@ import { UStack } from '@uilo/kit-stack';
 </style>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：横向堆叠
+- `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Horizontal stack
 
 ## API
 
-### 属性
+### Props
 
-| 属性         | 类型             | 默认值      | 说明         |
-| ------------ | ---------------- | ----------- | ------------ |
-| `direction?` | `StackDirection` | `'column'`  | 排列方向。   |
-| `gap?`       | `StackGap`       | `'md'`      | 间距。       |
-| `align?`     | `StackAlign`     | `'stretch'` | 交叉轴对齐。 |
-| `justify?`   | `StackJustify`   | `'start'`   | 主轴对齐。   |
-| `wrap?`      | `boolean`        | `false`     | 是否换行。   |
+| Prop         | Type             | Default     | Description           |
+| ------------ | ---------------- | ----------- | --------------------- |
+| `direction?` | `StackDirection` | `'column'`  | Direction.            |
+| `gap?`       | `StackGap`       | `'md'`      | Gap.                  |
+| `align?`     | `StackAlign`     | `'stretch'` | Cross-axis alignment. |
+| `justify?`   | `StackJustify`   | `'start'`   | Main-axis alignment.  |
+| `wrap?`      | `boolean`        | `false`     | Whether to wrap.      |
 
-### 插槽
+### Slots
 
-| 插槽      | 参数 | 说明     |
-| --------- | ---- | -------- |
-| `default` | —    | 子元素。 |
+| Slot      | Payload | Description |
+| --------- | ------- | ----------- |
+| `default` | —       | Children.   |
 
-### 类型定义
+### Type definitions
 
 #### `StackDirection`
 
