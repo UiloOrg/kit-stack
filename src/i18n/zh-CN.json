@@ -1,3 +1,5 @@
 {
+  "meta.title": "堆叠布局",
+  "meta.description": "按方向排列子元素的弹性布局。",
   "examples.FeaturesDemo": "横向堆叠"
 }
