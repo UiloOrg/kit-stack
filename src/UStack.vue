@@ -1,14 +1,26 @@
 <script lang="ts">
-/** 堆叠方向。 */
+/**
+ * 堆叠方向。
+ * @en Stack direction.
+ */
 export type StackDirection = 'row' | 'column';
 
-/** 间距。 */
+/**
+ * 间距。
+ * @en Gap.
+ */
 export type StackGap = 'none' | 'sm' | 'md' | 'lg';
 
-/** 交叉轴对齐。 */
+/**
+ * 交叉轴对齐。
+ * @en Cross-axis alignment.
+ */
 export type StackAlign = 'start' | 'center' | 'end' | 'stretch';
 
-/** 主轴对齐。 */
+/**
+ * 主轴对齐。
+ * @en Main-axis alignment.
+ */
 export type StackJustify = 'start' | 'center' | 'end' | 'between';
 
 /** 堆叠布局属性。 */

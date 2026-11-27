@@ -9,6 +9,7 @@ Flex layout that arranges children in one direction.
 - Category：Layout
 - Since：0.1.0
 - Repository：[UiloOrg/kit-stack](https://github.com/UiloOrg/kit-stack)
+- Documentation：[uilo.dev/components/stack](https://uilo.dev/components/stack)
 
 ## Install
 
@@ -17,6 +18,14 @@ pnpm add @uilo/kit-stack
 ```
 
 ## Usage
+
+```ts
+import { UStack } from '@uilo/kit-stack';
+```
+
+## Examples
+
+### Basic usage
 
 ```vue
 <script setup lang="ts">
@@ -49,10 +58,39 @@ import { UStack } from '@uilo/kit-stack';
 </style>
 ```
 
-## Examples
+### Horizontal stack
 
-- `BasicDemo.en-US.vue`: Basic usage
-- `FeaturesDemo.en-US.vue`: Horizontal stack
+```vue
+<script setup lang="ts">
+import { UStack } from '@uilo/kit-stack';
+</script>
+
+<template>
+  <section class="demo-item">
+    <h3 class="demo-item__title">Horizontal stack</h3>
+    <UStack direction="row" align="center" justify="space-between" wrap gap="sm">
+      <span>First</span>
+      <span>Second</span>
+      <span>Third</span>
+    </UStack>
+  </section>
+</template>
+
+<style scoped>
+.demo-item {
+  display: grid;
+  justify-items: start;
+  gap: var(--uilo-space-2);
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
+</style>
+```
 
 ## API
 
@@ -76,7 +114,7 @@ import { UStack } from '@uilo/kit-stack';
 
 #### `StackDirection`
 
-堆叠方向。
+Stack direction.
 
 ```ts
 'row' | 'column';
@@ -84,7 +122,7 @@ import { UStack } from '@uilo/kit-stack';
 
 #### `StackGap`
 
-间距。
+Gap.
 
 ```ts
 'none' | 'sm' | 'md' | 'lg';
@@ -92,7 +130,7 @@ import { UStack } from '@uilo/kit-stack';
 
 #### `StackAlign`
 
-交叉轴对齐。
+Cross-axis alignment.
 
 ```ts
 'start' | 'center' | 'end' | 'stretch';
@@ -100,7 +138,7 @@ import { UStack } from '@uilo/kit-stack';
 
 #### `StackJustify`
 
-主轴对齐。
+Main-axis alignment.
 
 ```ts
 'start' | 'center' | 'end' | 'between';

@@ -9,6 +9,7 @@
 - 分类：布局
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-stack](https://github.com/UiloOrg/kit-stack)
+- 文档：[uilo.dev/zh-CN/components/stack](https://uilo.dev/zh-CN/components/stack)
 
 ## 安装
 
@@ -17,6 +18,14 @@ pnpm add @uilo/kit-stack
 ```
 
 ## 使用
+
+```ts
+import { UStack } from '@uilo/kit-stack';
+```
+
+## 示例
+
+### 基础用法
 
 ```vue
 <script setup lang="ts">
@@ -49,10 +58,39 @@ import { UStack } from '@uilo/kit-stack';
 </style>
 ```
 
-## 示例
+### 横向堆叠
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：横向堆叠
+```vue
+<script setup lang="ts">
+import { UStack } from '@uilo/kit-stack';
+</script>
+
+<template>
+  <section class="demo-item">
+    <h3 class="demo-item__title">横向堆叠</h3>
+    <UStack direction="row" align="center" justify="space-between" wrap gap="sm">
+      <span>第一项</span>
+      <span>第二项</span>
+      <span>第三项</span>
+    </UStack>
+  </section>
+</template>
+
+<style scoped>
+.demo-item {
+  display: grid;
+  justify-items: start;
+  gap: var(--uilo-space-2);
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
+</style>
+```
 
 ## API
 
