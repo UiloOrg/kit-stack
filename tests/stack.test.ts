@@ -15,4 +15,14 @@ describe('UStack', () => {
     expect(style.flexDirection).toBe('row');
     expect(style.flexWrap).toBe('wrap');
   });
+
+  it('支持数字间距、baseline 与 evenly', () => {
+    const wrapper = mount(UStack, {
+      props: { direction: 'row', gap: 24, align: 'baseline', justify: 'evenly' },
+    });
+    const style = (wrapper.element as HTMLElement).style;
+    expect(style.gap).toBe('24px');
+    expect(style.alignItems).toBe('baseline');
+    expect(style.justifyContent).toBe('space-evenly');
+  });
 });

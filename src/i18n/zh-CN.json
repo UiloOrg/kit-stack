@@ -1,5 +1,12 @@
 {
   "meta.title": "堆叠布局",
   "meta.description": "按方向排列子元素的弹性布局。",
-  "examples.FeaturesDemo": "横向堆叠"
+  "props.direction": "排列方向。",
+  "props.gap": "间距；数字按像素处理。",
+  "props.align": "交叉轴对齐。",
+  "props.justify": "主轴对齐。",
+  "props.wrap": "是否换行。",
+  "slots.default": "子元素。",
+  "examples.BasicDemo": "基础用法",
+  "examples.FeaturesDemo": "横向、数字间距与分布"
 }

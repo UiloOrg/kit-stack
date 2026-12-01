@@ -58,7 +58,7 @@ import { UStack } from '@uilo/kit-stack';
 </style>
 ```
 
-### 横向堆叠
+### 横向、数字间距与分布
 
 ```vue
 <script setup lang="ts">
@@ -68,10 +68,19 @@ import { UStack } from '@uilo/kit-stack';
 <template>
   <section class="demo-item">
     <h3 class="demo-item__title">横向堆叠</h3>
-    <UStack direction="row" align="center" justify="space-between" wrap gap="sm">
+    <UStack direction="row" align="center" justify="between" wrap gap="sm">
       <span>第一项</span>
       <span>第二项</span>
       <span>第三项</span>
+    </UStack>
+  </section>
+
+  <section class="demo-item">
+    <h3 class="demo-item__title">数字间距与基线与分布</h3>
+    <UStack direction="row" :gap="24" align="baseline" justify="evenly">
+      <span class="stack-chip">短文本</span>
+      <span class="stack-chip stack-chip--tall">高文本</span>
+      <span class="stack-chip">中文本</span>
     </UStack>
   </section>
 </template>
@@ -89,6 +98,17 @@ import { UStack } from '@uilo/kit-stack';
   font-size: var(--uilo-font-size-13);
   font-weight: var(--uilo-font-weight-medium);
 }
+
+.stack-chip {
+  padding: var(--uilo-space-2) var(--uilo-space-3);
+  color: var(--uilo-color-brand-700);
+  background: var(--uilo-color-brand-100);
+  border-radius: var(--uilo-radius-md);
+}
+
+.stack-chip--tall {
+  padding-block: var(--uilo-space-4);
+}
 </style>
 ```
 
@@ -96,13 +116,13 @@ import { UStack } from '@uilo/kit-stack';
 
 ### 属性
 
-| 属性         | 类型             | 默认值      | 说明         |
-| ------------ | ---------------- | ----------- | ------------ |
-| `direction?` | `StackDirection` | `'column'`  | 排列方向。   |
-| `gap?`       | `StackGap`       | `'md'`      | 间距。       |
-| `align?`     | `StackAlign`     | `'stretch'` | 交叉轴对齐。 |
-| `justify?`   | `StackJustify`   | `'start'`   | 主轴对齐。   |
-| `wrap?`      | `boolean`        | `false`     | 是否换行。   |
+| 属性         | 类型                 | 默认值      | 说明                   |
+| ------------ | -------------------- | ----------- | ---------------------- |
+| `direction?` | `StackDirection`     | `'column'`  | 排列方向。             |
+| `gap?`       | `StackGap \| number` | `'md'`      | 间距；数字按像素处理。 |
+| `align?`     | `StackAlign`         | `'stretch'` | 交叉轴对齐。           |
+| `justify?`   | `StackJustify`       | `'start'`   | 主轴对齐。             |
+| `wrap?`      | `boolean`            | `false`     | 是否换行。             |
 
 ### 插槽
 
@@ -133,7 +153,7 @@ import { UStack } from '@uilo/kit-stack';
 交叉轴对齐。
 
 ```ts
-'start' | 'center' | 'end' | 'stretch';
+'start' | 'center' | 'end' | 'stretch' | 'baseline';
 ```
 
 #### `StackJustify`
@@ -141,5 +161,5 @@ import { UStack } from '@uilo/kit-stack';
 主轴对齐。
 
 ```ts
-'start' | 'center' | 'end' | 'between';
+'start' | 'center' | 'end' | 'between' | 'around' | 'evenly';
 ```

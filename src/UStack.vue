@@ -15,13 +15,13 @@ export type StackGap = 'none' | 'sm' | 'md' | 'lg';
  * 交叉轴对齐。
  * @en Cross-axis alignment.
  */
-export type StackAlign = 'start' | 'center' | 'end' | 'stretch';
+export type StackAlign = 'start' | 'center' | 'end' | 'stretch' | 'baseline';
 
 /**
  * 主轴对齐。
  * @en Main-axis alignment.
  */
-export type StackJustify = 'start' | 'center' | 'end' | 'between';
+export type StackJustify = 'start' | 'center' | 'end' | 'between' | 'around' | 'evenly';
 
 /** 堆叠布局属性。 */
 export interface Props {
@@ -31,10 +31,11 @@ export interface Props {
    */
   direction?: StackDirection;
   /**
-   * 间距。
+   * 间距；数字按像素处理。
    * @default 'md'
+   * @en Gap; numbers are treated as pixels.
    */
-  gap?: StackGap;
+  gap?: StackGap | number;
   /**
    * 交叉轴对齐。
    * @default 'stretch'
@@ -71,12 +72,20 @@ const props = withDefaults(defineProps<Props>(), {
 });
 defineSlots<Slots>();
 
-const ALIGN = { start: 'flex-start', center: 'center', end: 'flex-end', stretch: 'stretch' };
+const ALIGN = {
+  start: 'flex-start',
+  center: 'center',
+  end: 'flex-end',
+  stretch: 'stretch',
+  baseline: 'baseline',
+};
 const JUSTIFY = {
   start: 'flex-start',
   center: 'center',
   end: 'flex-end',
   between: 'space-between',
+  around: 'space-around',
+  evenly: 'space-evenly',
 };
 const GAP = {
   none: '0',
@@ -88,7 +97,7 @@ const GAP = {
 const layoutStyle = computed<CSSProperties>(() => ({
   display: 'flex',
   flexDirection: props.direction === 'row' ? 'row' : 'column',
-  gap: GAP[props.gap],
+  gap: typeof props.gap === 'number' ? `${props.gap}px` : GAP[props.gap],
   alignItems: ALIGN[props.align],
   justifyContent: JUSTIFY[props.justify],
   flexWrap: props.wrap ? 'wrap' : 'nowrap',

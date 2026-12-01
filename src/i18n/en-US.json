@@ -2,11 +2,11 @@
   "meta.title": "Stack",
   "meta.description": "Flex layout that arranges children in one direction.",
   "props.direction": "Direction.",
-  "props.gap": "Gap.",
+  "props.gap": "Gap; numbers are treated as pixels.",
   "props.align": "Cross-axis alignment.",
   "props.justify": "Main-axis alignment.",
   "props.wrap": "Whether to wrap.",
   "slots.default": "Children.",
   "examples.BasicDemo": "Basic usage",
-  "examples.FeaturesDemo": "Horizontal stack"
+  "examples.FeaturesDemo": "Horizontal, numeric gap and distribution"
 }
