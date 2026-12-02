@@ -61,15 +61,17 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
+import { useComponentProps } from '@uilo/kit-config';
 import { computed, type CSSProperties } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   direction: 'column',
   gap: 'md',
   align: 'stretch',
   justify: 'start',
   wrap: false,
 });
+const props = useComponentProps('UStack', rawProps);
 defineSlots<Slots>();
 
 const ALIGN = {
