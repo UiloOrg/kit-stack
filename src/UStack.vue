@@ -99,7 +99,7 @@ const GAP = {
 const layoutStyle = computed<CSSProperties>(() => ({
   display: 'flex',
   flexDirection: props.direction === 'row' ? 'row' : 'column',
-  gap: typeof props.gap === 'number' ? `${props.gap}px` : GAP[props.gap],
+  gap: typeof props.gap === 'number' ? `calc(${props.gap} * var(--uilo-unit))` : GAP[props.gap],
   alignItems: ALIGN[props.align],
   justifyContent: JUSTIFY[props.justify],
   flexWrap: props.wrap ? 'wrap' : 'nowrap',

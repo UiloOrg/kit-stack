@@ -21,7 +21,7 @@ describe('UStack', () => {
       props: { direction: 'row', gap: 24, align: 'baseline', justify: 'evenly' },
     });
     const style = (wrapper.element as HTMLElement).style;
-    expect(style.gap).toBe('24px');
+    expect(style.gap).toBe('calc(24 * var(--uilo-unit))');
     expect(style.alignItems).toBe('baseline');
     expect(style.justifyContent).toBe('space-evenly');
   });
