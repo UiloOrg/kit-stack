@@ -62,6 +62,7 @@ export interface Slots {
 
 <script setup lang="ts">
 import { useComponentProps } from '@uilo/kit-config';
+import { px } from '@uilo/kit-unit';
 import { computed, type CSSProperties } from 'vue';
 
 const rawProps = withDefaults(defineProps<Props>(), {
@@ -99,7 +100,7 @@ const GAP = {
 const layoutStyle = computed<CSSProperties>(() => ({
   display: 'flex',
   flexDirection: props.direction === 'row' ? 'row' : 'column',
-  gap: typeof props.gap === 'number' ? `calc(${props.gap} * var(--uilo-unit))` : GAP[props.gap],
+  gap: typeof props.gap === 'number' ? px(props.gap) : GAP[props.gap],
   alignItems: ALIGN[props.align],
   justifyContent: JUSTIFY[props.justify],
   flexWrap: props.wrap ? 'wrap' : 'nowrap',
