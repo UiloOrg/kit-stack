@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-stack/blob/main/README.z
 
 Flex layout that arranges children in one direction.
 
-- Category：Layout
-- Since：0.1.0
-- Repository：[UiloOrg/kit-stack](https://github.com/UiloOrg/kit-stack)
-- Documentation：[uilo.dev/components/stack](https://uilo.dev/components/stack)
+- Category: Layout
+- Since: 0.1.0
+- Repository: [UiloOrg/kit-stack](https://github.com/UiloOrg/kit-stack)
+- Documentation: [uiloorg.github.io/kit/components/stack](https://uiloorg.github.io/kit/components/stack)
 
 ## Install
 

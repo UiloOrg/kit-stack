@@ -16,7 +16,7 @@
 - 分类：布局
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-stack](https://github.com/UiloOrg/kit-stack)
-- 文档：[uilo.dev/zh-CN/components/stack](https://uilo.dev/zh-CN/components/stack)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/stack](https://uiloorg.github.io/kit/zh-CN/components/stack)
 
 ## 安装
 
