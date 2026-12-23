@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-stack/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
-
 Flex layout that arranges children in one direction.
 
 - Category: Layout
